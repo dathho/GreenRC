@@ -68,7 +68,7 @@ Things were tightened up and beautified.
 
 
 # FEATURES
-This touchOSC Document incorporates nearly every working example of "cool" touchOSC/lua stuff I could find and make to work over Christmas 2025.  If you want to learn those things like I did, it might be a place to start. Follow this repository to see commits.  Great, and very functional, updates to the timer coming I hope. I just couldn't make them work like I want yet.
+This touchOSC Document incorporates nearly every working example of "cool" touchOSC/lua stuff I could find and make to work over Christmas 2025.  If you want to learn those things like I did, it might be a place to start. Follow this repository to see commits.   The gig timer can be set to roll UP or DN.  DN provides a popup to choose the duration. douoble tap stop after UP to reset. 
 
 * Shiny Radial Faders, There is a "dialed down" version. most of which is there but hidden and only 1 version will be available.  There could be a button to switch one day, but I don't think it's that important to try and support crappy hardware.  TRK 5&6 are just hidden and disabled so could be traded on and off for BPM.
 * Battery, Clock, and Gig Timer.
