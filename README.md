@@ -22,7 +22,7 @@ Things were tightened up and beautified.
 7. __NOTE__ most of my PHRASES have all six tracks set RC-5 style (TRKn REC/PLAY 4) on MODE 1, with effects and various other things in the other MODE(s).  I reccomend you get a MODE setup you like and keep it the same.
 
 
- If you must set your own ASSIGNS, at least get https://www.rc600editor.com/, and scroll your life away. The RC-600 has nearly 3 pdf pages of possible assigns not including the IN & TRK 4 banks of 4 effects, foreach of 6 tracks. each of which can be 1 of 57 effects.  There are 4 ways to set the START and STOP of everything. Gets a little complicated after a while. At least with Moose's tool you can do it standing up. 1 number off, or slightly wrong target, there's no telling what you might end up with. The MEMORYXXA.RC0 files are provided to drop on your looper so you don't have to set them yourself. Still, you should use RC-Editor to checkk them.
+ If you must set your own ASSIGNS, at least get https://www.rc600editor.com/, and scroll your life away. The RC-600 has nearly 3 pdf pages of possible assigns not including the IN & TRK 4 banks of 4 effects, foreach of 6 tracks. each of which can be 1 of 57 effects.  There are 4 ways to set the START and STOP of everything. Gets a little complicated after a while. At least with Moose's tool you can do it standing up. 1 number off, or slightly wrong target, there's no telling what you might end up with. The MEMORYXXA.RC0 files are provided to drop on your looper so you don't have to set them yourself. Still, you should use RC-Editor to check them.
     
   __-- Subject To change --__  README may not keep up but the RC0 files should.
 
